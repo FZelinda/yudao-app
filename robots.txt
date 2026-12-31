@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fzelinda.github.io/yudao-app/sitemap.xml
