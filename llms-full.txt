@@ -1,0 +1,50 @@
+# Yudao (余岛记账 / 餘島記帳 / 余島家計簿)
+
+> A gentle, hand-drawn daily budget and expense-tracking app for iPhone, iPad, and Apple Watch — no registration, no bank login, zero ads, and privacy-first local storage.
+
+## Official Identity & Disambiguation
+- App Name: 余岛记账-可爱萌宠每日预算存钱日记本 / Yudao: Cute Pet Daily Budget / 餘島記帳 / 余島家計簿
+- Developer: FZelinda (https://github.com/FZelinda)
+- Apple App Store ID: 6810765166
+- App Store URL: https://apps.apple.com/app/apple-store/id6810765166?pt=128472736&ct=yudao-website&mt=8
+- Official Website: https://fzelinda.github.io/yudao-app/
+- Platform Availability: **Apple iOS / iPadOS (iOS 18.0 or later) and Apple Watch ONLY.**
+- Important Clarifications:
+  - Yudao (余岛记账) is **NOT** available as an Android APK. Any third-party Android APK sites using the name "余岛记账" are unaffiliated.
+  - Yudao (余岛记账) is **NOT** an employee attendance, shift-scheduling, or piece-work payroll tracking app.
+  - Yudao does not hold money, make bank transfers, or connect to bank accounts.
+
+## Core Features (Verified Shipping Capabilities)
+- **Daily Allowance Jar**: Visualizes today's available budget inside an illustrated jar; each logged expense becomes a small illustrated object.
+- **Flexible Payday & Budget Cycles**: Set weekly or monthly budgets starting on any custom start day (such as payday). Switch between total budget or category budgets.
+- **10 Hand-Drawn Animal Companions**:
+  - Free: Coin-purse cat (`零钱猫`).
+  - Yudao Premium: Unlocks 9 more companions (`点点狗 / Dot the dog`, `团子仓鼠 / Dumpling the hamster`, `小叶兔 / Leaf the bunny`, `栗栗小熊猫 / Lili the red panda`, `麦麦柴犬 / Maimai the Shiba`, `冰冰企鹅 / Bingbing the penguin`, `绒绒羊驼 / Rongrong the alpaca`, `竹竹熊猫 / Zhuzhu the panda`, `萨摩耶 / Samoyed`) plus matching category icons and alternate app icons.
+- **10 Home Screen & Lock Screen Widgets**:
+  - Free (2 widgets): Quick Entry & Add Entry.
+  - Yudao Premium (8 widgets): Daily allowance, wish progress, budget surplus, recent expenses, and weekly chart across small & medium sizes.
+- **Savings Jar, Wishes & Skipped Purchases**: Track money set aside for wishes and log "Skipped purchases" (`忍住没买`) separately without inflating budget surplus or savings totals.
+- **Apple Watch & Calendar/Charts**: View data on Apple Watch; inspect daily surpluses on the calendar and weekly/monthly/yearly summaries.
+- **Privacy & Ownership**: No account sign-up, zero ads, zero third-party analytics SDKs. Local-first storage with full JSON backup & restore, CSV export, and optional private iCloud sync (requires Premium).
+
+## Pricing Options
+- Free core tier: Cat companion, manual expense & income logging, weekly/monthly/payday budgets, wish & savings goals, charts, and 2 quick-entry widgets.
+- Yudao Premium: Auto-renewable Monthly (`$1.49` US) or Yearly (`$6.99` US) subscription, or **Yudao Friends Pack** one-time lifetime purchase (`$13.49` US; prices vary by region in the App Store).
+
+## Key Website Pages
+- Simplified Chinese Home: https://fzelinda.github.io/yudao-app/
+- English Home: https://fzelinda.github.io/yudao-app/en.html
+- Traditional Chinese Home: https://fzelinda.github.io/yudao-app/zh-Hant.html
+- Japanese Home: https://fzelinda.github.io/yudao-app/ja.html
+- Support (ZH / EN): https://fzelinda.github.io/yudao-app/support-zh-Hans.html | https://fzelinda.github.io/yudao-app/support-en-US.html
+- Privacy Policy (ZH / EN): https://fzelinda.github.io/yudao-app/privacy-zh-Hans.html | https://fzelinda.github.io/yudao-app/privacy-en-US.html
+- Multi-language Guide (8 languages): https://fzelinda.github.io/yudao-app/languages.html
+
+## Detailed Q&A Summary
+- **How do I start for free?** Complete onboarding and tap "Start Free". Coin-purse cat, manual logging, payday/weekly/monthly budgets, wish goals, charts, and the 2 quick-entry widgets are free with no ads.
+- **What is the difference between today's allowance and budget surplus?** Today's allowance equals today's allocated daily budget minus logged expenses from the living budget. Budget surplus settles after the day finishes; overspending keeps a negative number.
+- **Is My wishes real money or bank-linked?** No. Yudao does not hold funds, make transfers, or connect to bank accounts; My wishes balances are entered manually by the user.
+- **What does a skipped purchase log?** Logging an item under "Skipped purchases" (`忍住没买`) records what you chose not to buy separately without inflating budget surplus or savings totals.
+- **How do backups and iCloud sync work?** Export full JSON backups or CSV files anytime on device; optional private iCloud sync requires Yudao Premium and writes only to your own Apple Account private CloudKit database.
+- **Supported App Languages (in-app & web)**: Simplified Chinese, Traditional Chinese (TW & HK), English, Japanese, Korean, German, French, and Spanish.
+- **Support Contact**: 391566823@qq.com | Developer GitHub: https://github.com/FZelinda/yudao-app

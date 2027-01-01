@@ -32,7 +32,7 @@
 - Yudao Premium: Auto-renewable Monthly (`$1.49` US) or Yearly (`$6.99` US) subscription, or **Yudao Friends Pack** one-time lifetime purchase (`$13.49` US; prices vary by region in the App Store).
 
 ## Key Website Pages
-- Simplified Chinese Home: https://fzelinda.github.io/yudao-app/index.html
+- Simplified Chinese Home: https://fzelinda.github.io/yudao-app/
 - English Home: https://fzelinda.github.io/yudao-app/en.html
 - Traditional Chinese Home: https://fzelinda.github.io/yudao-app/zh-Hant.html
 - Japanese Home: https://fzelinda.github.io/yudao-app/ja.html
